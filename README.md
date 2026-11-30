@@ -1,4 +1,5 @@
 # Three Card Poker
+![Casino background](docs/casino.png)
 
 A desktop card game where two players are against a the dealer in **Three Card Poker.** Players can bet wagers and choose to play or fold.
 
