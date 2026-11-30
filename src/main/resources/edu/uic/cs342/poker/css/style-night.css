@@ -1,0 +1,11 @@
+.root {
+    -table-light: #26398a;
+    -table-dark: #0a0f2e;
+    -text-main: #ffffff;
+    -text-soft: #dbe4ff;
+    -accent: #7dd3fc;
+    -accent-text: #0a0f2e;
+    -danger: #d81b60;
+    -success: #5eead4;
+    -card-back: #3949ab;
+}
